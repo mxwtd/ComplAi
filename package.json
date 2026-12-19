@@ -13,9 +13,9 @@
   "dependencies": {
     "@astrojs/tailwind": "^3.1.1",
     "@fontsource/inter": "^4.5.15",
-    "astro": "^2.2.0",
+    "astro": "^7.4.7",
     "framer-motion": "^10.11.2",
-    "npm-check-updates": "^16.10.7",
+    "npm-check-updates": "^23.1.1",
     "tailwindcss": "^3.3.1"
   },
   "devDependencies": {
